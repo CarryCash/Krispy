@@ -1,0 +1,212 @@
+{
+  "pruebas": {
+    "Validación cruzada por partido (5 bloques)": {
+      "Sin modelo (tasa base)": {
+        "auc": 0.491,
+        "brier": 0.1258,
+        "log_loss": 0.4185,
+        "precision_falla": 0.0,
+        "recall_falla": 0.0,
+        "error_calibracion": 0.0043
+      },
+      "Solo el largo del pase": {
+        "auc": 0.63,
+        "brier": 0.1221,
+        "log_loss": 0.4074,
+        "precision_falla": 0.0,
+        "recall_falla": 0.0,
+        "error_calibracion": 0.0338
+      },
+      "Modelo sin calibrar": {
+        "auc": 0.883,
+        "brier": 0.0899,
+        "log_loss": 0.2883,
+        "precision_falla": 0.613,
+        "recall_falla": 0.354,
+        "error_calibracion": 0.0291
+      },
+      "Modelo calibrado (el que usa la app)": {
+        "auc": 0.883,
+        "brier": 0.0882,
+        "log_loss": 0.2808,
+        "precision_falla": 0.608,
+        "recall_falla": 0.364,
+        "error_calibracion": 0.0006
+      }
+    },
+    "Temporal: entrena Euro 2020 + Mundial 2022, prueba Euro 2024": {
+      "Sin modelo (tasa base)": {
+        "auc": 0.5,
+        "brier": 0.1186,
+        "log_loss": 0.4009,
+        "precision_falla": 0.0,
+        "recall_falla": 0.0,
+        "error_calibracion": 0.015
+      },
+      "Solo el largo del pase": {
+        "auc": 0.655,
+        "brier": 0.1141,
+        "log_loss": 0.3859,
+        "precision_falla": 0.0,
+        "recall_falla": 0.0,
+        "error_calibracion": 0.046
+      },
+      "Modelo sin calibrar": {
+        "auc": 0.898,
+        "brier": 0.0822,
+        "log_loss": 0.2665,
+        "precision_falla": 0.609,
+        "recall_falla": 0.389,
+        "error_calibracion": 0.0311
+      },
+      "Modelo calibrado (el que usa la app)": {
+        "auc": 0.898,
+        "brier": 0.0808,
+        "log_loss": 0.2581,
+        "precision_falla": 0.618,
+        "recall_falla": 0.356,
+        "error_calibracion": 0.0107
+      }
+    },
+    "Partidos de Ecuador (no vistos al entrenar)": {
+      "Sin modelo (tasa base)": {
+        "auc": 0.5,
+        "brier": 0.1416,
+        "log_loss": 0.4578,
+        "precision_falla": 0.0,
+        "recall_falla": 0.0,
+        "error_calibracion": 0.0227
+      },
+      "Solo el largo del pase": {
+        "auc": 0.588,
+        "brier": 0.1392,
+        "log_loss": 0.4536,
+        "precision_falla": 0.0,
+        "recall_falla": 0.0,
+        "error_calibracion": 0.0317
+      },
+      "Modelo sin calibrar": {
+        "auc": 0.849,
+        "brier": 0.1084,
+        "log_loss": 0.3428,
+        "precision_falla": 0.584,
+        "recall_falla": 0.268,
+        "error_calibracion": 0.0396
+      },
+      "Modelo calibrado (el que usa la app)": {
+        "auc": 0.849,
+        "brier": 0.1061,
+        "log_loss": 0.3397,
+        "precision_falla": 0.586,
+        "recall_falla": 0.274,
+        "error_calibracion": 0.0231
+      }
+    }
+  },
+  "calibracion_temporal": [
+    {
+      "predicho": 0.405,
+      "real": 0.417,
+      "n": 4272
+    },
+    {
+      "predicho": 0.632,
+      "real": 0.64,
+      "n": 4625
+    },
+    {
+      "predicho": 0.791,
+      "real": 0.809,
+      "n": 3550
+    },
+    {
+      "predicho": 0.892,
+      "real": 0.909,
+      "n": 4295
+    },
+    {
+      "predicho": 0.942,
+      "real": 0.964,
+      "n": 4563
+    },
+    {
+      "predicho": 0.97,
+      "real": 0.982,
+      "n": 3145
+    },
+    {
+      "predicho": 0.981,
+      "real": 0.989,
+      "n": 4315
+    },
+    {
+      "predicho": 0.989,
+      "real": 0.994,
+      "n": 3998
+    },
+    {
+      "predicho": 0.996,
+      "real": 0.998,
+      "n": 6335
+    },
+    {
+      "predicho": 0.998,
+      "real": 0.999,
+      "n": 1176
+    }
+  ],
+  "calibracion_temporal_sin_calibrar": [
+    {
+      "predicho": 0.328,
+      "real": 0.41,
+      "n": 4028
+    },
+    {
+      "predicho": 0.669,
+      "real": 0.616,
+      "n": 4027
+    },
+    {
+      "predicho": 0.826,
+      "real": 0.788,
+      "n": 4027
+    },
+    {
+      "predicho": 0.895,
+      "real": 0.898,
+      "n": 4028
+    },
+    {
+      "predicho": 0.929,
+      "real": 0.959,
+      "n": 4027
+    },
+    {
+      "predicho": 0.949,
+      "real": 0.978,
+      "n": 4027
+    },
+    {
+      "predicho": 0.962,
+      "real": 0.988,
+      "n": 4028
+    },
+    {
+      "predicho": 0.972,
+      "real": 0.994,
+      "n": 4027
+    },
+    {
+      "predicho": 0.98,
+      "real": 0.997,
+      "n": 4027
+    },
+    {
+      "predicho": 0.988,
+      "real": 0.999,
+      "n": 4028
+    }
+  ],
+  "partidos": 166,
+  "pases": 129997
+}

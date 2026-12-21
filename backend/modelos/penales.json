@@ -1,0 +1,27 @@
+{
+ "penales": 204,
+ "en_tandas": 142,
+ "conversion": 0.667,
+ "fuera": 0.103,
+ "ataja_si_adivina": 0.77,
+ "zonas": {
+  "izquierda": {
+   "tiros": 97,
+   "frecuencia": 0.475,
+   "gol": 0.629,
+   "fuera": 0.134
+  },
+  "centro": {
+   "tiros": 21,
+   "frecuencia": 0.103,
+   "gol": 0.81,
+   "fuera": 0.19
+  },
+  "derecha": {
+   "tiros": 86,
+   "frecuencia": 0.422,
+   "gol": 0.674,
+   "fuera": 0.047
+  }
+ }
+}

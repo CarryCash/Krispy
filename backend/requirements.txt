@@ -1,0 +1,10 @@
+statsbombpy
+pandas
+numpy
+scikit-learn
+joblib
+fastapi
+uvicorn
+# desarrollo
+pytest
+httpx

@@ -1,0 +1,8 @@
+{
+  "partidos_entrenamiento": 166,
+  "pases": 129997,
+  "auc_por_partido": 0.883,
+  "brier": 0.0882,
+  "brier_base": 0.1258,
+  "auc_ecuador": 0.849
+}

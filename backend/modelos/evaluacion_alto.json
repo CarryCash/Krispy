@@ -1,0 +1,110 @@
+{
+  "pases_altos": 16145,
+  "pases": 129997,
+  "partidos": 166,
+  "en_pases_altos": {
+    "modelo_general": {
+      "auc": 0.611,
+      "brier": 0.2746,
+      "log_loss": 0.7985,
+      "predicho": 0.6,
+      "real": 0.448
+    },
+    "modelo_alto": {
+      "auc": 0.731,
+      "brier": 0.2036,
+      "log_loss": 0.5962,
+      "predicho": 0.448,
+      "real": 0.448
+    },
+    "tasa_base": {
+      "auc": 0.5,
+      "brier": 0.2473,
+      "log_loss": 0.6877,
+      "predicho": 0.448,
+      "real": 0.448
+    }
+  },
+  "calibracion": [
+    {
+      "predicho": 0.238,
+      "real": 0.253,
+      "n": 1915
+    },
+    {
+      "predicho": 0.246,
+      "real": 0.243,
+      "n": 1867
+    },
+    {
+      "predicho": 0.251,
+      "real": 0.239,
+      "n": 1207
+    },
+    {
+      "predicho": 0.285,
+      "real": 0.291,
+      "n": 1519
+    },
+    {
+      "predicho": 0.329,
+      "real": 0.322,
+      "n": 1593
+    },
+    {
+      "predicho": 0.411,
+      "real": 0.412,
+      "n": 1692
+    },
+    {
+      "predicho": 0.516,
+      "real": 0.516,
+      "n": 1557
+    },
+    {
+      "predicho": 0.674,
+      "real": 0.672,
+      "n": 1673
+    },
+    {
+      "predicho": 0.756,
+      "real": 0.775,
+      "n": 1509
+    },
+    {
+      "predicho": 0.8,
+      "real": 0.779,
+      "n": 1613
+    }
+  ],
+  "coeficientes": {
+    "largo": {
+      "general": -0.39,
+      "alto": -0.261
+    },
+    "linea": {
+      "general": 0.709,
+      "alto": -0.042
+    },
+    "receptor": {
+      "general": 0.563,
+      "alto": 1.265
+    },
+    "en_linea": {
+      "general": -0.264,
+      "alto": 0.192
+    },
+    "cerca_receptor": {
+      "general": -0.059,
+      "alto": 0.219
+    },
+    "avance": {
+      "general": -0.365,
+      "alto": -0.087
+    },
+    "control": {
+      "general": 0.263,
+      "alto": -0.017
+    }
+  }
+}

@@ -1,0 +1,615 @@
+{
+ "metrica": "Valor dejado en la mesa por pase, sobre lo esperado para su zona (centésimas de xG). Negativo = decide mejor que lo normal.",
+ "fuente": "StatsBomb Open Data, Mundial 2022 (datos 360). Valores fuera de muestra.",
+ "spearman_con_etapa": -0.349,
+ "equipos": [
+  {
+   "equipo": "Argentina",
+   "original": "Argentina",
+   "etapa": "Campeón",
+   "partidos": 7,
+   "pases": 3272,
+   "sobre_esperado": -0.0695,
+   "ic95": [
+    -0.0899,
+    -0.0419
+   ],
+   "perdido_por_pase": 0.4227,
+   "pct_fantasma": 0.1329,
+   "puesto_rango": [
+    1,
+    5
+   ],
+   "puesto": 1
+  },
+  {
+   "equipo": "España",
+   "original": "Spain",
+   "etapa": "Octavos",
+   "partidos": 4,
+   "pases": 3220,
+   "sobre_esperado": -0.0666,
+   "ic95": [
+    -0.1221,
+    0.0032
+   ],
+   "perdido_por_pase": 0.3876,
+   "pct_fantasma": 0.1171,
+   "puesto_rango": [
+    1,
+    10
+   ],
+   "puesto": 2
+  },
+  {
+   "equipo": "Países Bajos",
+   "original": "Netherlands",
+   "etapa": "Cuartos",
+   "partidos": 5,
+   "pases": 2206,
+   "sobre_esperado": -0.0639,
+   "ic95": [
+    -0.1294,
+    0.006
+   ],
+   "perdido_por_pase": 0.3986,
+   "pct_fantasma": 0.1278,
+   "puesto_rango": [
+    1,
+    12
+   ],
+   "puesto": 3
+  },
+  {
+   "equipo": "Bélgica",
+   "original": "Belgium",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 1368,
+   "sobre_esperado": -0.0511,
+   "ic95": [
+    -0.0819,
+    -0.0132
+   ],
+   "perdido_por_pase": 0.3823,
+   "pct_fantasma": 0.1235,
+   "puesto_rango": [
+    1,
+    8
+   ],
+   "puesto": 4
+  },
+  {
+   "equipo": "Croacia",
+   "original": "Croatia",
+   "etapa": "Semifinal",
+   "partidos": 7,
+   "pases": 3340,
+   "sobre_esperado": -0.0359,
+   "ic95": [
+    -0.0745,
+    0.0118
+   ],
+   "perdido_por_pase": 0.4588,
+   "pct_fantasma": 0.1458,
+   "puesto_rango": [
+    2,
+    13
+   ],
+   "puesto": 5
+  },
+  {
+   "equipo": "Inglaterra",
+   "original": "England",
+   "etapa": "Cuartos",
+   "partidos": 5,
+   "pases": 2507,
+   "sobre_esperado": -0.0296,
+   "ic95": [
+    -0.0482,
+    -0.009
+   ],
+   "perdido_por_pase": 0.4422,
+   "pct_fantasma": 0.1424,
+   "puesto_rango": [
+    4,
+    10
+   ],
+   "puesto": 6
+  },
+  {
+   "equipo": "Canadá",
+   "original": "Canada",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 1121,
+   "sobre_esperado": -0.0197,
+   "ic95": [
+    -0.0908,
+    0.0243
+   ],
+   "perdido_por_pase": 0.4556,
+   "pct_fantasma": 0.1499,
+   "puesto_rango": [
+    2,
+    18
+   ],
+   "puesto": 7
+  },
+  {
+   "equipo": "Corea del Sur",
+   "original": "South Korea",
+   "etapa": "Octavos",
+   "partidos": 4,
+   "pases": 1459,
+   "sobre_esperado": -0.0179,
+   "ic95": [
+    -0.0707,
+    0.0193
+   ],
+   "perdido_por_pase": 0.5372,
+   "pct_fantasma": 0.1905,
+   "puesto_rango": [
+    3,
+    15
+   ],
+   "puesto": 8
+  },
+  {
+   "equipo": "Francia",
+   "original": "France",
+   "etapa": "Final",
+   "partidos": 7,
+   "pases": 2811,
+   "sobre_esperado": -0.0137,
+   "ic95": [
+    -0.0336,
+    0.0116
+   ],
+   "perdido_por_pase": 0.4605,
+   "pct_fantasma": 0.1469,
+   "puesto_rango": [
+    6,
+    14
+   ],
+   "puesto": 9
+  },
+  {
+   "equipo": "Dinamarca",
+   "original": "Denmark",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 1377,
+   "sobre_esperado": -0.0073,
+   "ic95": [
+    -0.0383,
+    0.0151
+   ],
+   "perdido_por_pase": 0.4891,
+   "pct_fantasma": 0.1503,
+   "puesto_rango": [
+    6,
+    15
+   ],
+   "puesto": 10
+  },
+  {
+   "equipo": "Ecuador",
+   "original": "Ecuador",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 1024,
+   "sobre_esperado": -0.0018,
+   "ic95": [
+    -0.0405,
+    0.0538
+   ],
+   "perdido_por_pase": 0.4087,
+   "pct_fantasma": 0.1514,
+   "puesto_rango": [
+    6,
+    19
+   ],
+   "puesto": 11
+  },
+  {
+   "equipo": "Suiza",
+   "original": "Switzerland",
+   "etapa": "Octavos",
+   "partidos": 4,
+   "pases": 1409,
+   "sobre_esperado": -0.0017,
+   "ic95": [
+    -0.0303,
+    0.018
+   ],
+   "perdido_por_pase": 0.4825,
+   "pct_fantasma": 0.1576,
+   "puesto_rango": [
+    7,
+    16
+   ],
+   "puesto": 12
+  },
+  {
+   "equipo": "Alemania",
+   "original": "Germany",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 1501,
+   "sobre_esperado": 0.0006,
+   "ic95": [
+    -0.0732,
+    0.0777
+   ],
+   "perdido_por_pase": 0.5724,
+   "pct_fantasma": 0.1939,
+   "puesto_rango": [
+    2,
+    23
+   ],
+   "puesto": 13
+  },
+  {
+   "equipo": "Catar",
+   "original": "Qatar",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 1043,
+   "sobre_esperado": 0.0077,
+   "ic95": [
+    -0.0267,
+    0.0506
+   ],
+   "perdido_por_pase": 0.435,
+   "pct_fantasma": 0.1563,
+   "puesto_rango": [
+    8,
+    19
+   ],
+   "puesto": 14
+  },
+  {
+   "equipo": "Brasil",
+   "original": "Brazil",
+   "etapa": "Cuartos",
+   "partidos": 5,
+   "pases": 2326,
+   "sobre_esperado": 0.0154,
+   "ic95": [
+    -0.0073,
+    0.0467
+   ],
+   "perdido_por_pase": 0.5434,
+   "pct_fantasma": 0.1625,
+   "puesto_rango": [
+    11,
+    20
+   ],
+   "puesto": 15
+  },
+  {
+   "equipo": "Marruecos",
+   "original": "Morocco",
+   "etapa": "Semifinal",
+   "partidos": 7,
+   "pases": 1979,
+   "sobre_esperado": 0.0185,
+   "ic95": [
+    -0.0325,
+    0.075
+   ],
+   "perdido_por_pase": 0.484,
+   "pct_fantasma": 0.1713,
+   "puesto_rango": [
+    7,
+    23
+   ],
+   "puesto": 16
+  },
+  {
+   "equipo": "Arabia Saudita",
+   "original": "Saudi Arabia",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 791,
+   "sobre_esperado": 0.0202,
+   "ic95": [
+    -0.0114,
+    0.0978
+   ],
+   "perdido_por_pase": 0.6137,
+   "pct_fantasma": 0.2048,
+   "puesto_rango": [
+    10,
+    26
+   ],
+   "puesto": 17
+  },
+  {
+   "equipo": "Polonia",
+   "original": "Poland",
+   "etapa": "Octavos",
+   "partidos": 4,
+   "pases": 1055,
+   "sobre_esperado": 0.0232,
+   "ic95": [
+    -0.0286,
+    0.0882
+   ],
+   "perdido_por_pase": 0.4853,
+   "pct_fantasma": 0.1858,
+   "puesto_rango": [
+    8,
+    25
+   ],
+   "puesto": 18
+  },
+  {
+   "equipo": "Serbia",
+   "original": "Serbia",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 1049,
+   "sobre_esperado": 0.046,
+   "ic95": [
+    0.0204,
+    0.0632
+   ],
+   "perdido_por_pase": 0.5552,
+   "pct_fantasma": 0.1945,
+   "puesto_rango": [
+    16,
+    23
+   ],
+   "puesto": 19
+  },
+  {
+   "equipo": "Camerún",
+   "original": "Cameroon",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 862,
+   "sobre_esperado": 0.0503,
+   "ic95": [
+    0.0141,
+    0.1097
+   ],
+   "perdido_por_pase": 0.5618,
+   "pct_fantasma": 0.21,
+   "puesto_rango": [
+    16,
+    27
+   ],
+   "puesto": 20
+  },
+  {
+   "equipo": "Túnez",
+   "original": "Tunisia",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 928,
+   "sobre_esperado": 0.0509,
+   "ic95": [
+    0.0096,
+    0.0949
+   ],
+   "perdido_por_pase": 0.5101,
+   "pct_fantasma": 0.1767,
+   "puesto_rango": [
+    14,
+    26
+   ],
+   "puesto": 21
+  },
+  {
+   "equipo": "Estados Unidos",
+   "original": "United States",
+   "etapa": "Octavos",
+   "partidos": 4,
+   "pases": 1626,
+   "sobre_esperado": 0.0651,
+   "ic95": [
+    0.0396,
+    0.1033
+   ],
+   "perdido_por_pase": 0.5987,
+   "pct_fantasma": 0.1857,
+   "puesto_rango": [
+    18,
+    28
+   ],
+   "puesto": 22
+  },
+  {
+   "equipo": "México",
+   "original": "Mexico",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 909,
+   "sobre_esperado": 0.0775,
+   "ic95": [
+    -0.0003,
+    0.1391
+   ],
+   "perdido_por_pase": 0.562,
+   "pct_fantasma": 0.2024,
+   "puesto_rango": [
+    16,
+    31
+   ],
+   "puesto": 23
+  },
+  {
+   "equipo": "Portugal",
+   "original": "Portugal",
+   "etapa": "Cuartos",
+   "partidos": 5,
+   "pases": 2293,
+   "sobre_esperado": 0.0777,
+   "ic95": [
+    0.0477,
+    0.1266
+   ],
+   "perdido_por_pase": 0.5671,
+   "pct_fantasma": 0.1801,
+   "puesto_rango": [
+    20,
+    30
+   ],
+   "puesto": 24
+  },
+  {
+   "equipo": "Uruguay",
+   "original": "Uruguay",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 1039,
+   "sobre_esperado": 0.0801,
+   "ic95": [
+    0.062,
+    0.1221
+   ],
+   "perdido_por_pase": 0.5732,
+   "pct_fantasma": 0.2021,
+   "puesto_rango": [
+    22,
+    29
+   ],
+   "puesto": 25
+  },
+  {
+   "equipo": "Ghana",
+   "original": "Ghana",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 881,
+   "sobre_esperado": 0.0813,
+   "ic95": [
+    0.0075,
+    0.1828
+   ],
+   "perdido_por_pase": 0.5375,
+   "pct_fantasma": 0.1907,
+   "puesto_rango": [
+    14,
+    31
+   ],
+   "puesto": 26
+  },
+  {
+   "equipo": "Irán",
+   "original": "Iran",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 724,
+   "sobre_esperado": 0.0838,
+   "ic95": [
+    0.0653,
+    0.1425
+   ],
+   "perdido_por_pase": 0.6194,
+   "pct_fantasma": 0.221,
+   "puesto_rango": [
+    22,
+    30
+   ],
+   "puesto": 27
+  },
+  {
+   "equipo": "Senegal",
+   "original": "Senegal",
+   "etapa": "Octavos",
+   "partidos": 4,
+   "pases": 1149,
+   "sobre_esperado": 0.0947,
+   "ic95": [
+    0.0268,
+    0.2034
+   ],
+   "perdido_por_pase": 0.6537,
+   "pct_fantasma": 0.2376,
+   "puesto_rango": [
+    18,
+    32
+   ],
+   "puesto": 28
+  },
+  {
+   "equipo": "Gales",
+   "original": "Wales",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 941,
+   "sobre_esperado": 0.1091,
+   "ic95": [
+    0.0638,
+    0.195
+   ],
+   "perdido_por_pase": 0.5528,
+   "pct_fantasma": 0.1966,
+   "puesto_rango": [
+    24,
+    32
+   ],
+   "puesto": 29
+  },
+  {
+   "equipo": "Japón",
+   "original": "Japan",
+   "etapa": "Octavos",
+   "partidos": 4,
+   "pases": 1251,
+   "sobre_esperado": 0.1144,
+   "ic95": [
+    0.0141,
+    0.1833
+   ],
+   "perdido_por_pase": 0.6073,
+   "pct_fantasma": 0.1863,
+   "puesto_rango": [
+    21,
+    32
+   ],
+   "puesto": 30
+  },
+  {
+   "equipo": "Australia",
+   "original": "Australia",
+   "etapa": "Octavos",
+   "partidos": 4,
+   "pases": 1091,
+   "sobre_esperado": 0.1171,
+   "ic95": [
+    0.0223,
+    0.2051
+   ],
+   "perdido_por_pase": 0.5902,
+   "pct_fantasma": 0.1971,
+   "puesto_rango": [
+    21,
+    32
+   ],
+   "puesto": 31
+  },
+  {
+   "equipo": "Costa Rica",
+   "original": "Costa Rica",
+   "etapa": "Grupos",
+   "partidos": 3,
+   "pases": 757,
+   "sobre_esperado": 0.1339,
+   "ic95": [
+    0.0535,
+    0.3103
+   ],
+   "perdido_por_pase": 0.532,
+   "pct_fantasma": 0.1717,
+   "puesto_rango": [
+    20,
+    32
+   ],
+   "puesto": 32
+  }
+ ]
+}

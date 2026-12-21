@@ -1,0 +1,47 @@
+{
+ "tiros": 3670,
+ "modelos": {
+  "base": {
+   "auc": 0.779,
+   "brier": 0.0734,
+   "log_loss": 0.2629
+  },
+  "presion": {
+   "auc": 0.79,
+   "brier": 0.0726,
+   "log_loss": 0.259
+  },
+  "boosting": {
+   "auc": 0.782,
+   "brier": 0.074,
+   "log_loss": 0.2634
+  }
+ },
+ "statsbomb_xg": {
+  "auc": 0.813,
+  "brier": 0.0681,
+  "log_loss": 0.2431
+ },
+ "mejora_log_loss_vs_base": {
+  "presion": [
+   0.00385,
+   0.00094,
+   0.00691
+  ],
+  "boosting": [
+   -0.00052,
+   -0.00735,
+   0.00711
+  ]
+ },
+ "coeficientes_presion": {
+  "log_distancia": 0.915,
+  "distancia": -1.374,
+  "angulo": 0.723,
+  "rivales_en_cono": -0.47,
+  "arquero_en_cono": -0.026,
+  "log_presion": 0.265,
+  "rivales_3m": -0.086,
+  "arquero_dist": 0.135
+ }
+}

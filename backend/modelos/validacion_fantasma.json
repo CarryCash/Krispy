@@ -1,0 +1,148 @@
+{
+  "partidos": 166,
+  "pases": 129965,
+  "versiones": {
+    "xt_destino": {
+      "nombre": "Solo xT del destino (sin modelo de pase)",
+      "correlacion_parcial": [
+        0.0274,
+        0.0164,
+        0.0372
+      ]
+    },
+    "sin_riesgo": {
+      "nombre": "P(llega) × xT, sin calibrar, sin riesgo",
+      "correlacion_parcial": [
+        0.0407,
+        0.0302,
+        0.0513
+      ]
+    },
+    "con_riesgo_crudo": {
+      "nombre": "Con riesgo, sin calibrar",
+      "correlacion_parcial": [
+        0.04,
+        0.0307,
+        0.0484
+      ],
+      "margenes": {
+        "0.0": {
+          "diferencia": [
+            -0.0097,
+            -0.0162,
+            -0.0044
+          ],
+          "pct_con_fantasma": 0.982
+        },
+        "0.005": {
+          "diferencia": [
+            -0.0052,
+            -0.0068,
+            -0.0034
+          ],
+          "pct_con_fantasma": 0.221
+        },
+        "0.01": {
+          "diferencia": [
+            -0.0049,
+            -0.007,
+            -0.0032
+          ],
+          "pct_con_fantasma": 0.124
+        },
+        "0.02": {
+          "diferencia": [
+            -0.0033,
+            -0.0065,
+            -0.0004
+          ],
+          "pct_con_fantasma": 0.046
+        },
+        "0.03": {
+          "diferencia": [
+            -0.0038,
+            -0.007,
+            0.0001
+          ],
+          "pct_con_fantasma": 0.023
+        },
+        "0.05": {
+          "diferencia": [
+            -0.0057,
+            -0.0131,
+            0.0012
+          ],
+          "pct_con_fantasma": 0.008
+        }
+      },
+      "fantasmas_menos_60": 0.316,
+      "por_equipo": {
+        "equipos_partido": 332,
+        "correlacion_parcial": -0.204
+      }
+    },
+    "con_riesgo_calibrado": {
+      "nombre": "Con riesgo, calibrado (la app actual)",
+      "correlacion_parcial": [
+        0.0442,
+        0.0351,
+        0.0524
+      ],
+      "margenes": {
+        "0.0": {
+          "diferencia": [
+            -0.01,
+            -0.0154,
+            -0.0047
+          ],
+          "pct_con_fantasma": 0.982
+        },
+        "0.005": {
+          "diferencia": [
+            -0.0047,
+            -0.0063,
+            -0.0032
+          ],
+          "pct_con_fantasma": 0.247
+        },
+        "0.01": {
+          "diferencia": [
+            -0.0058,
+            -0.0078,
+            -0.0043
+          ],
+          "pct_con_fantasma": 0.125
+        },
+        "0.02": {
+          "diferencia": [
+            -0.0061,
+            -0.0092,
+            -0.003
+          ],
+          "pct_con_fantasma": 0.043
+        },
+        "0.03": {
+          "diferencia": [
+            -0.0074,
+            -0.0128,
+            -0.0038
+          ],
+          "pct_con_fantasma": 0.022
+        },
+        "0.05": {
+          "diferencia": [
+            -0.0114,
+            -0.0168,
+            -0.0044
+          ],
+          "pct_con_fantasma": 0.007
+        }
+      },
+      "fantasmas_menos_60": 0.431,
+      "por_equipo": {
+        "equipos_partido": 332,
+        "correlacion_parcial": -0.19
+      }
+    }
+  }
+}

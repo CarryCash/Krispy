@@ -1,0 +1,89 @@
+{
+  "pases": 129965,
+  "pases_altos": 16121,
+  "versiones": {
+    "actual": {
+      "correlacion_parcial": [
+        0.0442,
+        0.0368,
+        0.0524
+      ],
+      "diferencia_fantasma": [
+        -0.0058,
+        -0.0079,
+        -0.0036
+      ],
+      "pct_con_fantasma": 0.125,
+      "pct_fantasma_en_pases_altos": 0.326,
+      "por_equipo": {
+        "equipos_partido": 332,
+        "correlacion_parcial": -0.19
+      },
+      "veredictos_que_cambian": 0
+    },
+    "real_alto": {
+      "correlacion_parcial": [
+        0.0508,
+        0.043,
+        0.0582
+      ],
+      "diferencia_fantasma": [
+        -0.0061,
+        -0.0079,
+        -0.0045
+      ],
+      "pct_con_fantasma": 0.161,
+      "pct_fantasma_en_pases_altos": 0.615,
+      "por_equipo": {
+        "equipos_partido": 332,
+        "correlacion_parcial": -0.236
+      },
+      "veredictos_que_cambian": 7013
+    },
+    "ambas_alturas": {
+      "correlacion_parcial": [
+        0.0524,
+        0.044,
+        0.0596
+      ],
+      "diferencia_fantasma": [
+        -0.0065,
+        -0.0083,
+        -0.0045
+      ],
+      "pct_con_fantasma": 0.164,
+      "pct_fantasma_en_pases_altos": 0.622,
+      "por_equipo": {
+        "equipos_partido": 332,
+        "correlacion_parcial": -0.242
+      },
+      "veredictos_que_cambian": 7347
+    }
+  },
+  "pareado_contra_actual": {
+    "real_alto": {
+      "mejora_correlacion": [
+        0.0066,
+        0.0019,
+        0.0114
+      ],
+      "cambio_diferencia_fantasma": [
+        -0.0003,
+        -0.0013,
+        0.0007
+      ]
+    },
+    "ambas_alturas": {
+      "mejora_correlacion": [
+        0.0082,
+        0.0043,
+        0.0126
+      ],
+      "cambio_diferencia_fantasma": [
+        -0.0007,
+        -0.0018,
+        0.0004
+      ]
+    }
+  }
+}

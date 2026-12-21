@@ -1,0 +1,113 @@
+{
+  "ataques": 1500,
+  "repeticiones": 4,
+  "segundos": 687,
+  "politicas": {
+    "planifica": {
+      "goles_por_ataque": 0.0285,
+      "rango": [
+        0.0271,
+        0.0299
+      ],
+      "diferencia_con_ia": 0.0076,
+      "diferencia_rango": [
+        0.0064,
+        0.009
+      ],
+      "terminan_en_tiro": 0.338,
+      "pierden_balon": 0.662,
+      "pases_por_ataque": 3.21
+    },
+    "ia": {
+      "goles_por_ataque": 0.0209,
+      "rango": [
+        0.0198,
+        0.022
+      ],
+      "diferencia_con_ia": 0.0,
+      "diferencia_rango": [
+        0.0,
+        0.0
+      ],
+      "terminan_en_tiro": 0.507,
+      "pierden_balon": 0.493,
+      "pases_por_ataque": 3.38
+    },
+    "real": {
+      "goles_por_ataque": 0.0075,
+      "rango": [
+        0.0069,
+        0.0081
+      ],
+      "diferencia_con_ia": -0.0134,
+      "diferencia_rango": [
+        -0.0145,
+        -0.0123
+      ],
+      "terminan_en_tiro": 0.453,
+      "pierden_balon": 0.547,
+      "pases_por_ataque": 3.88
+    },
+    "segura": {
+      "goles_por_ataque": 0.0009,
+      "rango": [
+        0.0007,
+        0.0011
+      ],
+      "diferencia_con_ia": -0.02,
+      "diferencia_rango": [
+        -0.0211,
+        -0.0189
+      ],
+      "terminan_en_tiro": 0.828,
+      "pierden_balon": 0.172,
+      "pases_por_ataque": 5.39
+    },
+    "ambiciosa": {
+      "goles_por_ataque": 0.0171,
+      "rango": [
+        0.0161,
+        0.0181
+      ],
+      "diferencia_con_ia": -0.0037,
+      "diferencia_rango": [
+        -0.005,
+        -0.0026
+      ],
+      "terminan_en_tiro": 0.271,
+      "pierden_balon": 0.729,
+      "pases_por_ataque": 1.45
+    },
+    "azar": {
+      "goles_por_ataque": 0.002,
+      "rango": [
+        0.0016,
+        0.0024
+      ],
+      "diferencia_con_ia": -0.0189,
+      "diferencia_rango": [
+        -0.0201,
+        -0.0179
+      ],
+      "terminan_en_tiro": 0.125,
+      "pierden_balon": 0.875,
+      "pases_por_ataque": 3.01
+    },
+    "tira_ya": {
+      "goles_por_ataque": 0.0007,
+      "rango": [
+        0.0006,
+        0.0009
+      ],
+      "diferencia_con_ia": -0.0201,
+      "diferencia_rango": [
+        -0.0213,
+        -0.0191
+      ],
+      "terminan_en_tiro": 1.0,
+      "pierden_balon": 0.0,
+      "pases_por_ataque": 0.0
+    }
+  },
+  "nota": "Los dados usan las probabilidades del propio modelo: mide si la IA aprovecha las reglas del juego, no si decide mejor que un futbolista en un partido real."
+}
